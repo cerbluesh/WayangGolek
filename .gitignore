@@ -1,7 +1,6 @@
-__pycache__/
-*.pyc
-.venv/
-checkpoints/
+/target
+Cargo.lock
 *.pt
-tiny_shakespeare.txt
+checkpoints/
+__pycache__/
 *.log
