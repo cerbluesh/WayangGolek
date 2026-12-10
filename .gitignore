@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 checkpoints/
 *.pt
+tiny_shakespeare.txt
+*.log
