@@ -20,7 +20,7 @@ class DendriticFront(nn.Module):
     def __init__(self, d_in, d_out, n_branches=4, p=0.1):
         super().__init__()
         self.branches = nn.ModuleList([nn.Linear(d_in, d_out, bias=False) for _ in range(n_branches)])
-        self.gain = nn.Parameter(torch.ones(n_branches, 1, d_out) / n_branches)
+        self.gain = nn.Parameter(torch.ones(n_branches, 1, 1, d_out) / n_branches)
         self.inhibitor = nn.Linear(d_in, d_out)
         self.drop = nn.Dropout(p)
     def forward(self, x):
