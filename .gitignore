@@ -33,3 +33,16 @@ agent_*.log
 mock_agent_*.log
 groq_agent_*.log
 universal.log
+
+# Runtime databases
+*.db
+*.db-journal
+brain_rust/*.db
+
+# Checkpoints (gunakan LFS jika perlu di-track)
+checkpoints/
+
+# Model files (sudah di LFS, tapi jaga-jaga)
+*.pt
+*.bin
+*.safetensors
