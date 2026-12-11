@@ -1,0 +1,73 @@
+{
+  "providers": [
+    {
+      "name": "openai",
+      "kind": "openai",
+      "base_url": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-4.1-mini",
+      "api_key_env": "OPENAI_API_KEY",
+      "enabled": true,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "claude",
+      "kind": "anthropic",
+      "base_url": "https://api.anthropic.com/v1/messages",
+      "model": "claude-sonnet-4-20250514",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "enabled": true,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "gemini",
+      "kind": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "model": "gemini-2.5-flash",
+      "api_key_env": "GEMINI_API_KEY",
+      "enabled": true,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "groq",
+      "kind": "openai",
+      "base_url": "https://api.groq.com/openai/v1/chat/completions",
+      "model": "llama-3.3-70b-versatile",
+      "api_key_env": "GROQ_API_KEY",
+      "enabled": false,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "openrouter",
+      "kind": "openai",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "model": "openai/gpt-4.1-mini",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": false,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "deepseek",
+      "kind": "openai",
+      "base_url": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-chat",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "enabled": false,
+      "timeout_secs": 90,
+      "max_tokens": 2048
+    },
+    {
+      "name": "ollama-local",
+      "kind": "ollama",
+      "base_url": "http://localhost:11434/api/chat",
+      "model": "qwen2.5:7b",
+      "enabled": false,
+      "timeout_secs": 120,
+      "max_tokens": 2048
+    }
+  ]
+}
