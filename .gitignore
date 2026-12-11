@@ -40,7 +40,6 @@ universal.log
 brain_rust/*.db
 
 # Checkpoints (gunakan LFS jika perlu di-track)
-checkpoints/
 
 # Model files (sudah di LFS, tapi jaga-jaga)
 *.pt
