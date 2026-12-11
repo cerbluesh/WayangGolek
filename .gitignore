@@ -1,6 +1,35 @@
+# Rust
 /target
-Cargo.lock
-*.pt
-checkpoints/
+**/*.rs.bk
+brain_rust/target/
+brain_rust/Cargo.lock
+
+# Python
 __pycache__/
+*.pyc
+.venv/
+brain_rust/.venv/
+
+# Model & data
+*.bin.zst
+*.zst
+wayang.db
+wayang.db.*
+wayang.json
+wayang_*.json
+skill_*.json
+agents_config.json
+.env
 *.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test
+agent_*.log
+mock_agent_*.log
+groq_agent_*.log
+universal.log
