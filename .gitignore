@@ -42,6 +42,3 @@ brain_rust/*.db
 # Checkpoints (gunakan LFS jika perlu di-track)
 
 # Model files (sudah di LFS, tapi jaga-jaga)
-*.pt
-*.bin
-*.safetensors
